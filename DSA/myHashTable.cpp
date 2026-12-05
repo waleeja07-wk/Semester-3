@@ -8,6 +8,9 @@ private:
     int size;
     int cap;
 
+    bool isFull() { return size == cap; }
+    bool isEmpty() { return size == 0; }
+
 public:
     HashTable(int c)
     {
@@ -31,23 +34,26 @@ public:
 
     void insert(int key)
     {
+        if (isFull())
+        {
+            cout << "Table is Full!" << endl;
+            return;
+        }
+
         int pos = hash(key);
-        int i = pos;
         if (arr[pos] != -1)
         {
             int count = 0;
 
-            while (arr[i] != -1)
+            while (arr[pos] != -1)
             {
-                i++;
+                pos;
                 count++;
-                if (i == cap)
-                    i = 0;
-                if (count == cap)
-                    break;
+                if (pos == cap)
+                    pos = 0;
             }
         }
-        arr[i] = key;
+        arr[pos] = key;
         size++;
     }
 
@@ -60,7 +66,7 @@ public:
             cout << "key not in table" << endl;
             return false;
         }
- 
+
         if (arr[pos] == -2)
         {
             cout << "key is removed from table" << endl;
@@ -144,6 +150,6 @@ int main()
     h1.removeKey(5);
     h1.removeKey(77);
     cout << h1.search(89) << endl;
-    
+
     h1.print();
 }
