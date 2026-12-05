@@ -51,11 +51,9 @@ void heap::insert(int val)
         cout << "Heap is Full!" << endl;
         return;
     }
-    else
-    {
-        size++;
-        *(arr + size) = val;
-    }
+
+    size++;
+    *(arr + size) = val;
 
     for (int i = size; i > 1; i = i / 2)
     {
