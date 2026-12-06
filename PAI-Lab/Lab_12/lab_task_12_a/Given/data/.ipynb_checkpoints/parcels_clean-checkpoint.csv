@@ -1,0 +1,12 @@
+ID,Customer,City,Weight,Charge,Status
+P101,Ayesha,Peshawar,2.5,350,Delivered
+P102,Bilal,Lahore,1.2,250,Pending
+P103,Sana,Karachi,7.8,900,Delivered
+P105,Hira,Peshawar,4.0,570,Delivered
+P106,Kamran,Islamabad,12.5,1500,Pending
+P107,Nida,Karachi,3.3,450,Delivered
+P108,Fahad,Unknown,0.8,200,Pending
+P109,Mariam,Peshawar,6.1,750,Pending
+P110,Zain,Lahore,9.0,570,Delivered
+P111,Rabia,Karachi,5.5,600,Pending
+P112,Omer,Lahore,2.0,300,Delivered
