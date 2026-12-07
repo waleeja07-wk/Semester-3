@@ -1,0 +1,6 @@
+01-Oct,food,450
+01-Oct,transport,120
+02-Oct,books,900
+03-Oct,food,380
+04-Oct,transport,150
+05-Oct,food,520
