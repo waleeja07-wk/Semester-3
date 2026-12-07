@@ -1,0 +1,2 @@
+readings_day1.txt,5,32.30
+readings_day2.txt,7,30.71
