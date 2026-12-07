@@ -1,4 +1,4 @@
-as_discipline_issue = False
+has_discipline_issue = False
 is_Sports_Student = True
 Marks = 57
 Attendance = 80
