@@ -1,0 +1,36 @@
+{
+    "library": "City Library",
+    "fine_per_day": 20,
+    "max_days": 14,
+    "members": [
+        {
+            "id": "M01",
+            "name": "Ali",
+            "borrowed": [
+                {"book": "B01", "days": 10},
+                {"book": "B03", "days": 18}
+            ]
+        },
+        {
+            "id": "M02",
+            "name": "Sara",
+            "borrowed": []
+        },
+        {
+            "id": "M03",
+            "name": "Hamza",
+            "borrowed": [
+                {"book": "B05", "days": 21},
+                {"book": "B02", "days": 16},
+                {"book": "B06", "days": 3}
+            ]
+        },
+        {
+            "id": "M04",
+            "name": "Zara",
+            "borrowed": [
+                {"book": "B02", "days": 14}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "name": "Ali",
+    "age": 19,
+    "skills": [
+        "python",
+        "git"
+    ],
+    "marks": {
+        "quiz": 8,
+        "mid": 22,
+        "final": 38
+    },
+    "hostel": false,
+    "ta": null
+}

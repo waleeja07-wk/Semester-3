@@ -1,0 +1,6 @@
+{
+    'library': 'City Library',
+    'members': [
+        {'id': 'M01', 'name': 'Ali', 'borrowed': []}
+    ]
+}

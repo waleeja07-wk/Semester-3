@@ -1,0 +1,52 @@
+[
+    {
+        "roll": "24P-0101",
+        "name": "Khan, Ali",
+        "city": "Peshawar",
+        "marks": {
+            "quiz": 8,
+            "mid": 22,
+            "final": 38
+        }
+    },
+    {
+        "roll": "24P-0102",
+        "name": "Sara",
+        "city": "Lahore",
+        "marks": {
+            "quiz": 9,
+            "mid": 27,
+            "final": 45
+        }
+    },
+    {
+        "roll": "24P-0103",
+        "name": "Hamza",
+        "city": "Karachi",
+        "marks": {
+            "quiz": 5,
+            "mid": 15,
+            "final": 24
+        }
+    },
+    {
+        "roll": "24P-0104",
+        "name": "Malik, Zara",
+        "city": "Lahore",
+        "marks": {
+            "quiz": 7,
+            "mid": 24,
+            "final": 36
+        }
+    },
+    {
+        "roll": "24P-0105",
+        "name": "Omar",
+        "city": "Peshawar",
+        "marks": {
+            "quiz": 4,
+            "mid": 12,
+            "final": 20
+        }
+    }
+]

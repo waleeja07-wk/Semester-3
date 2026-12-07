@@ -1,0 +1,9 @@
+ID,Title,Author,Copies,Issued
+B01,Python Crash Course,Eric Matthes,5,3
+B02,Clean Code,Robert Martin,3,3
+B03,"Learning Python, 5th Edition",Mark Lutz,4,1
+B04,Deep Learning,Ian Goodfellow,2,two
+B05,Data Science from Scratch,Joel Grus,6,2
+B06,"Hands-On Machine Learning, 3rd Edition",Aurelien Geron,3,3
+B07,Automate the Boring Stuff,Al Sweigart,4,
+B08,"Think Python, 2nd Edition",Allen Downey,2,0

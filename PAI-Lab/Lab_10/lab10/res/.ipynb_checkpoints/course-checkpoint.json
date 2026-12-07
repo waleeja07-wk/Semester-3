@@ -1,0 +1,31 @@
+{
+    "title": "Programming for AI",
+    "code": "AI-2002",
+    "credit_hours": 3,
+    "has_lab": true,
+    "ta": null,
+    "instructor": {
+        "name": "Dr. Sadia",
+        "office": "Room 12"
+    },
+    "students": [
+        {
+            "roll": "24P-0101",
+            "name": "Ali",
+            "marks": {"quiz": 8, "mid": 22, "final": 38},
+            "skills": ["python", "git"]
+        },
+        {
+            "roll": "24P-0102",
+            "name": "Sara",
+            "marks": {"quiz": 9, "mid": 27, "final": 45},
+            "skills": ["python", "excel", "sql"]
+        },
+        {
+            "roll": "24P-0103",
+            "name": "Hamza",
+            "marks": {"quiz": 5, "mid": 15, "final": 24},
+            "skills": []
+        }
+    ]
+}
