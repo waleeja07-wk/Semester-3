@@ -1,0 +1,5 @@
+{
+    name: "Ali",
+    'department': 'CS',
+    "marks": 85,
+}

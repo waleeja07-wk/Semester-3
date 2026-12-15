@@ -1,0 +1,12 @@
+{
+    "roll_no": 101,
+    "name": "Ali",
+    "department": "CS",
+    "cgpa": 3.45,
+    "is_active": true,
+    "advisor": null,
+    "courses": [
+        {"course": "Programming", "marks": 85},
+        {"course": "Calculus", "marks": 72}
+    ]
+}

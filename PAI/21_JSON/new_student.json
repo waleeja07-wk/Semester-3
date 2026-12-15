@@ -1,0 +1,12 @@
+{
+    "roll_no": 104,
+    "name": "Fatima",
+    "department": "AI",
+    "is_active": true,
+    "courses": [
+        {
+            "course": "Programming",
+            "marks": 88
+        }
+    ]
+}

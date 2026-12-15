@@ -1,0 +1,47 @@
+[
+    {
+        "roll_no": 101,
+        "name": "Ali",
+        "department": "CS",
+        "courses": [
+            {
+                "course": "Programming",
+                "marks": 85
+            },
+            {
+                "course": "Calculus",
+                "marks": 72
+            }
+        ]
+    },
+    {
+        "roll_no": 102,
+        "name": "Sara",
+        "department": "SE",
+        "courses": [
+            {
+                "course": "Programming",
+                "marks": 92
+            },
+            {
+                "course": "Calculus",
+                "marks": 88
+            }
+        ]
+    },
+    {
+        "roll_no": 103,
+        "name": "Ahmed",
+        "department": "CS",
+        "courses": [
+            {
+                "course": "Programming",
+                "marks": 78
+            },
+            {
+                "course": "Calculus",
+                "marks": 70
+            }
+        ]
+    }
+]

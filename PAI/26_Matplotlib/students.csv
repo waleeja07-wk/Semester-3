@@ -1,0 +1,13 @@
+roll_no,name,city,department,semester,cgpa,attendance
+101,Ali,Lahore,CS,3,3.45,88
+102,Sara,Karachi,SE,5,3.82,95
+103,Ahmed,Lahore,AI,3,2.65,72
+104,Fatima,Islamabad,CS,7,3.91,97
+105,Bilal,Karachi,DS,5,2.30,64
+106,Ayesha,Lahore,SE,3,3.10,81
+107,Usman,Peshawar,CS,7,2.85,79
+108,Hina,Islamabad,AI,5,3.55,90
+109,Hamza,Lahore,DS,3,1.95,58
+110,Zainab,Karachi,CS,5,3.68,92
+111,Omar,Peshawar,AI,7,3.05,76
+112,Maryam,Islamabad,SE,3,3.30,85
