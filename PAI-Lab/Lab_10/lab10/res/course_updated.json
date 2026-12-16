@@ -57,6 +57,18 @@
             "skills": [
                 "python"
             ]
+        },
+        {
+            "roll": "24P-0108",
+            "name": "Ayesha",
+            "marks": {
+                "quiz": 9,
+                "mid": 25,
+                "final": 41
+            },
+            "skills": [
+                "python"
+            ]
         }
     ]
 }
