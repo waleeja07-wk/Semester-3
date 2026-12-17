@@ -29,24 +29,23 @@ public:
 int main()
 {
     ArrayList list;
+    list.add(7);
+    list.add(1);
+    list.add(6);
+    list.add(8);
     list.add(5);
     list.add(2);
     list.add(9);
     list.add(4);
-    list.add(7);
-    list.add(6);
-    list.add(1);
-    list.add(3);
-    list.add(8);
     list.display();
     list.rearrangeList();
     list.display();
-    // list.insert(1, 15);
-    // list.display();
-    // list.remove(2);
-    // list.display();
-    // list.set(1, 70);
-    // list.display();
+    list.insert(1, 15);
+    list.display();
+    list.remove(2);
+    list.display();
+    list.set(1, 70);
+    list.display();
 
     cout << "Element at index 1: " << list.get(1) << endl;
     cout << "Size: " << list.getSize() << endl;
@@ -91,7 +90,7 @@ void ArrayList::insert(int index, int value)
         cout << "List is full." << endl;
         return;
     }
-    if (index < 0 || index > size)
+    if (!isValidIndex(index))
     {
         cout << "Invalid index." << endl;
         return;
@@ -162,27 +161,26 @@ int ArrayList::getSize()
     return size;
 }
 
-void ArrayList::rearrangeList(){
+// Arrange List: Alternate odd and even values
+void ArrayList::rearrangeList()
+{
     int count = 0;
-    for(int i=0; i<size; i++){
-        if(*(arr+i)%2==0){
-            insert(count, *(arr+i));
-            remove(i+1);
+    for (int i = 0; i < size; i++)
+    {
+        if (*(arr + i) % 2 == 0)
+        {
+            insert(count, *(arr + i));
+            remove(i + 1);
             count++;
         }
-        
     }
-    count=0;
-    int j=1;
-    for(int i=0; i<size; i+=2){
-        if(*(arr+i)%2!=0){
-            
-            insert(count+j, *(arr+i));
-            remove(i+1);
-            count++;
-            j++;
-        }
-        
+
+    int j = 1;
+    for (int i = count; i <= size - 1 && j < i; i++)
+    {
+        insert(j, *(arr + i));
+        remove(i + 1);
+        j += 2;
     }
 }
 
