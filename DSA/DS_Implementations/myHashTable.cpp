@@ -7,9 +7,7 @@ private:
     int *arr;
     int size;
     int cap;
-
     bool isFull() { return size == cap; }
-    bool isEmpty() { return size == 0; }
 
 public:
     HashTable(int c)
@@ -22,6 +20,7 @@ public:
         }
         size = 0;
     }
+
     ~HashTable()
     {
         delete[] arr;
@@ -41,18 +40,14 @@ public:
         }
 
         int pos = hash(key);
-        if (arr[pos] != -1)
-        {
-            int count = 0;
 
-            while (arr[pos] != -1)
-            {
-                pos;
-                count++;
-                if (pos == cap)
-                    pos = 0;
-            }
+        while (arr[pos] != -1 && arr[pos] != -2)
+        {
+            pos++;
+            if (pos == cap)
+                pos = 0;
         }
+
         arr[pos] = key;
         size++;
     }
@@ -67,27 +62,24 @@ public:
             return false;
         }
 
-        if (arr[pos] == -2)
+        int count = 0;
+        while (arr[pos] != key)
         {
-            cout << "key is removed from table" << endl;
-            return false;
-        }
+            pos++;
+            count++;
+            if (pos == cap)
+                pos = 0;
 
-        if (arr[pos] != key)
-        {
-            int i = pos;
-            int count = 0;
-            while (arr[i] != key)
+            if (arr[pos] == -1)
             {
-                i++;
-                count++;
-                if (i == cap)
-                    i = 0;
-                if (count == cap)
-                {
-                    cout << "key not in table" << endl;
-                    return false;
-                }
+                cout << "key not in table" << endl;
+                return false;
+            }
+
+            if (count == cap)
+            {
+                cout << "key not in table" << endl;
+                return false;
             }
         }
         return true;
@@ -97,36 +89,33 @@ public:
     {
         int pos = hash(key);
 
-        if (pos == -1)
+        if (arr[pos] == -1)
         {
             cout << "key not in table" << endl;
             return;
         }
-        if (arr[pos] == -2)
-        {
-            cout << "key already removed from table" << endl;
-            return;
-        }
 
-        int i = pos;
-        if (arr[pos] != key)
+        int count = 0;
+        while (arr[pos] != key)
         {
-            int count = 0;
-            while (arr[i] != key)
+            pos++;
+            count++;
+            if (pos == cap)
+                pos = 0;
+            if (arr[pos] == -1)
             {
-                i++;
-                count++;
-                if (i == cap)
-                    i = 0;
-                if (count == cap)
-                {
-                    cout << "key not in table" << endl;
-                    return;
-                }
+                cout << "key not in table" << endl;
+                return;
+            }
+            if (count == cap)
+            {
+                cout << "key not in table" << endl;
+                return;
             }
         }
 
-        arr[i] = -2;
+        arr[pos] = -2;
+        size--;
     }
 
     void print()
