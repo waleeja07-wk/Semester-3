@@ -47,7 +47,11 @@ public:
             }
             else
             {
+                Node *last = head;
+                while (last->next != head)
+                    last = last->next;
                 n->next = head;
+                last->next = n;
                 head = n;
             }
         }

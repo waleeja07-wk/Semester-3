@@ -10,8 +10,15 @@ int fact(int n)
     return n * fact(n - 1);
 }
 
-int fibonacci(int n){
-    
+// Josephus Problem With recursion
+int josephus(int n)
+{
+    if (n == 1)
+        return 1;
+    if (n % 2 != 0)
+        return 2 * josephus(n / 2) + 1;
+    else
+        return 2 * josephus(n / 2) - 1;
 }
 
 int main()
